@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+alembic
+psycopg2-binary
+python-dotenv
+firebase-admin
+cryptography
+ollama
+apscheduler
+requests
+beautifulsoup4
+playwright
+python-multipart
